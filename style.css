@@ -1,0 +1,201 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+  
+}
+/***************font******************/
+
+@font-face {
+  font-family: "im_fell_englishregular";
+  src:
+    url("fonts/imfellenglish-regular-webfont.woff2") format("woff2"),
+    url("fonts/imfellenglish-regular-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.trykker-regular {
+  font-family: "Trykker", serif;
+  font-weight: 400;
+  font-style: normal;
+
+   font-family: "Trykker", serif;
+  font-weight:lighter;
+  font-style: normal;
+}
+
+/***************color******************/
+.color1 {
+  color: #ff6f91;
+}
+.color2 {
+  color: #ff9671;
+}
+.color3 {
+  color: #ffc75f;
+}
+.color4 {
+  color: #f9f871;
+}
+
+
+h1 {
+  font-family: "im_fell_englishregular";
+  margin-block: 2rem 1rem;
+  font-size: 2.5rem;
+  padding-left: 20px;
+  
+}
+
+h2{
+  font-family: "Trykker, serif";
+  font-weight: bold;
+  font-style: normal;
+  padding-left: 20px;
+  margin-block: 1rem 0.5rem;
+
+
+}
+h3{
+  font-family: "Trykker, serif";
+  font-weight: bold;
+  font-style: normal;
+   padding-left: 20px;
+  margin-block: 1rem 0.5rem;
+  
+
+}
+p{
+   font-family: "Trykker, serif";
+   font-weight: lighter;
+  font-style: normal;
+   padding-left: 20px;
+   padding-bottom: 1rem;
+  
+   
+  
+}
+
+.dl_list{
+  font-family: "Trykker, serif";
+  font-weight: lighter;
+  font-style: normal;
+   padding-left: 20px;
+   margin: 1rem ;
+   
+   width: 250px;
+  border: 10px solid #dda0dd;
+  margin: 20px;
+   
+}
+
+footer{
+  font-family: "Trykker, serif";
+  font-weight: lighter;
+  font-style: normal;
+  padding-top: 2rem;
+}
+
+.new_computer{
+  border: 3px solid #dda0dd;
+  margin: 20px;
+  
+  
+}
+
+.old_computer{
+  
+  border: 3px solid #dda0dd;
+  margin: 20px;
+  
+}
+
+.Forside{
+  background-color:#eee6da ;
+  
+}
+
+.dummy-image{
+  border: 3px solid #dda0dd;
+  margin: 20px;
+  
+}
+.min_computer{
+ background-color:#eee6da ;
+}
+
+
+.operativsystem{
+   background-color:#eee6da ;
+}
+.mac_pic{
+   border: 3px solid #dda0dd;
+  margin: 20px;
+}
+.windows_pic{
+   border: 3px solid #dda0dd;
+  margin: 20px;
+}
+.tablet_pic{
+    border: 3px solid #dda0dd;
+  margin: 20px;
+}
+
+
+.grafikkort{
+   border: 3px solid #dda0dd;
+  margin: 20px;
+  
+}
+
+.luft{
+   border: 3px solid #dda0dd;
+  margin: 20px;
+
+}
+
+.motherboard1{
+   border: 3px solid #dda0dd;
+  margin: 20px;
+
+}
+.src{
+    border: 3px solid #dda0dd;
+  margin: 20px;
+
+}.vand{
+  border: 3px solid #dda0dd;
+  margin: 20px;
+}
+
+.komponenter{
+background-color:#eee6da ;
+}
+
+
+
+.galleri{
+  background-color:#eee6da ;
+}
+
+.imgs{
+   border: 3px solid #dda0dd;
+  margin: 20px;
+
+}
+
+.galleri{
+  background-color:#eee6da ;
+}
+
+
+
+
